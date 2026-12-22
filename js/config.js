@@ -15,7 +15,7 @@
 var WEB = true;
 /* Código de confirmación de la versión web (cifrado para que no se lea a simple vista). */
 var WEB_K = [27,56,49,93,70,79,178,219,222,205];
-var RESTRICT = true;
+var RESTRICT = false;
 
 var COURSE = {
   titulo: "2. Política de Prevención de Delitos de Roche",
